@@ -10,7 +10,7 @@ body {
     font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     cursor: url('horizontalrotatingfish./cursor.png') 16 16, auto;
     background-color:aqua;
-    background-image: url('gupp-fish.gif'), url('ocean.gif');
+    background-image: url('gupp-fish.gif'), url('sparklyocean.gif');
     color:var(--text);
     margin: 20px;
     text-align: center;
